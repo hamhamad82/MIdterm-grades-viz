@@ -30,7 +30,7 @@ Run the visualization script to generate the graph:
 *This will save `midterm_distribution.png` in your folder.*
 
 ## 📁 File Structure
-```text
+~~~text
 numerical-viz/
 │
 ├── midterm1.pdf               # Source data (not included in repo)
@@ -41,16 +41,16 @@ numerical-viz/
 ├── viz.py                     # Histogram generation script
 ├── midterm_scores.csv         # Extracted data
 └── midterm_distribution.png   # Final visualization
+~~~
 
 ## 📈 Findings (From the extracted data)
-Total Students: ~515
+- **Total Students:** ~515
+- **Mean Score:** 17.6 / 30
+- **Median Score:** 18.0 / 30
+- **Distribution Note:** The data shows a bimodal distribution with massive spikes at **25** (36 students) and **30** (30 students), but a heavy left tail dragging the average down. 
 
-Mean Score: 17.6 / 30
+## 📸 Visualization Preview
+![Grade Distribution](midterm_distribution.png)
 
-Median Score: 18.0 / 30
-
-Distribution Note: The data shows a bimodal distribution with massive spikes at 25 (36 students) and 30 (30 students), but a heavy left tail dragging the average down.
-
-📸 Visualization Preview
-https://midterm_distribution.png/
-
+---
+*Built with Python, pandas, and a healthy dose of regex.*
